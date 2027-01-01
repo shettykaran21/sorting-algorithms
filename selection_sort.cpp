@@ -10,7 +10,7 @@ using namespace std;
     - Average case - O(n^2)
     - Worst case - O(n^2)
 */
-void selection_sort(vector<int> &v) {
+void selection_sort(vector<int>& v) {
     int n = v.size();
 
     for (int i = 0; i < n - 1; ++i) {
@@ -26,7 +26,7 @@ void selection_sort(vector<int> &v) {
     }
 }
 
-void selection_sort_2(vector<int> &v) {
+void selection_sort_2(vector<int>& v) {
     int n = v.size();
 
     for (int i = 0; i < n - 1; ++i) {
@@ -40,7 +40,7 @@ int main() {
 
     selection_sort(v);
 
-    for (int &el : v) {
+    for (int& el : v) {
         cout << el << ' ';
     }
     cout << '\n';

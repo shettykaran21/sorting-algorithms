@@ -10,7 +10,7 @@ using namespace std;
     - Average case - O(n^2) (If the list is randomly ordered)
     - Worst case - O(n^2) (If the list is in reverse order)
 */
-void bubble_sort(vector<int> &v) {
+void bubble_sort(vector<int>& v) {
     int n = v.size();
     bool swapped = false;
 
@@ -31,7 +31,7 @@ int main() {
 
     bubble_sort(v);
 
-    for (int &el : v) {
+    for (int& el : v) {
         cout << el << ' ';
     }
     cout << '\n';

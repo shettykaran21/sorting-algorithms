@@ -2,7 +2,7 @@
 
 using namespace std;
 
-int partition(vector<int> &v, int low, int high) {
+int partition(vector<int>& v, int low, int high) {
     int pivot = v[low];
 
     int i = low, j = high;
@@ -32,7 +32,7 @@ int partition(vector<int> &v, int low, int high) {
 // Pick random element and swap it with first element
 // In case of choosing first element as pivot, worst case is when array is in descending order.
 // In case of choosing last element as pivot, worst case is when array is in ascending order (already sorted).
-int partition_r(vector<int> &v, int low, int high) {
+int partition_r(vector<int>& v, int low, int high) {
     srand(time(NULL));
     int random = low + rand() % (high - low);
 
@@ -47,7 +47,7 @@ int partition_r(vector<int> &v, int low, int high) {
     Time - O(nlogn)
     Space - O(1)
 */
-void quick_sort(vector<int> &v, int low, int high) {
+void quick_sort(vector<int>& v, int low, int high) {
     if (low < high) {
         int pi = partition_r(v, low, high);
 
@@ -56,7 +56,7 @@ void quick_sort(vector<int> &v, int low, int high) {
     }
 }
 
-void solve(vector<int> &v) {
+void solve(vector<int>& v) {
     int low = 0, high = v.size() - 1;
     quick_sort(v, low, high);
 }
@@ -66,7 +66,7 @@ int main() {
 
     solve(v);
 
-    for (int &el : v) {
+    for (int& el : v) {
         cout << el << ' ';
     }
     cout << '\n';

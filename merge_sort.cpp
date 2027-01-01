@@ -2,7 +2,7 @@
 
 using namespace std;
 
-void merge(vector<int> &v, int low, int mid, int high) {
+void merge(vector<int>& v, int low, int mid, int high) {
     int n1 = mid - low + 1;
     int n2 = high - mid;
 
@@ -50,7 +50,7 @@ void merge(vector<int> &v, int low, int mid, int high) {
     Time - O(nlogn)
     Space - O(n)
 */
-void merge_sort(vector<int> &v, int low, int high) {
+void merge_sort(vector<int>& v, int low, int high) {
     if (low >= high) {
         return;
     }
@@ -63,7 +63,7 @@ void merge_sort(vector<int> &v, int low, int high) {
     merge(v, low, mid, high);
 }
 
-void solve(vector<int> &v) {
+void solve(vector<int>& v) {
     merge_sort(v, 0, v.size() - 1);
 }
 
@@ -72,7 +72,7 @@ int main() {
 
     solve(v);
 
-    for (int &el : v) {
+    for (int& el : v) {
         cout << el << ' ';
     }
     cout << '\n';
